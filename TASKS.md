@@ -4,7 +4,7 @@
 - [x] Bestaande GitHub-repo gebruiken
 - [x] Baselinebestanden lokaal plaatsen en pushen
 - [x] Muse audit laten doen op SPEC/DECISIONS/bronclaims
-- [ ] Besluiten 1A/2A/3A/4B en auditrechtzettingen verwerken
+- [x] Besluiten 1A/2A/3A/4B en auditrechtzettingen verwerken
 - [ ] Antigravity korte risico-check Laravel + Inertia/Blade
 
 ## Open besluiten

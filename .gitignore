@@ -9,3 +9,7 @@
 Thumbs.db
 /.idea/
 /.vscode/
+.claude/
+.gemini/
+.envrc
+.mcp.json
